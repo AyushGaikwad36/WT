@@ -1,0 +1,60 @@
+<!DOCTYPE html> 
+<html> 
+<head> 
+  <meta charset="UTF-8"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <title>Multi-Section Webpage</title> 
+  <style> 
+    * { margin: 0; padding: 0; box-sizing: border-box; } 
+    body { font-family: Arial, sans-serif; } 
+    header { background: #2c3e7a; padding: 15px 30px; position: sticky; top: 0; } 
+    nav ul { list-style: none; display: flex; gap: 20px; } 
+    nav a { color: white; text-decoration: none; font-size: 16px; } 
+    nav a:hover { color: #f9a825; } 
+    section { padding: 60px 30px; min-height: 300px; } 
+    #home { background: #eef0fa; text-align: center; } 
+    #home h1 { font-size: 2.5rem; color: #2c3e7a; } 
+    #about { background: #fff; } 
+    #services { background: #f5f5f5; } 
+    article { background: white; padding: 20px; margin: 10px 0; border-left: 4px solid #3949ab; 
+border-radius: 4px; } 
+    #contact { background: #eef0fa; } 
+    footer { background: #2c3e7a; color: white; text-align: center; padding: 20px; } 
+  </style> 
+</head> 
+<body> 
+  <header> 
+    <nav> 
+      <ul> 
+        <li><a href="#home">Home</a></li> 
+        <li><a href="#about">About</a></li> 
+        <li><a href="#services">Services</a></li> 
+        <li><a href="#contact">Contact</a></li> 
+      </ul> 
+    </nav> 
+  </header> 
+ 
+  <section id="home"> 
+    <h1>Welcome to My Website</h1> 
+    <p>This is the Home section.</p> 
+  </section> 
+ 
+  <section id="about"> 
+    <h2>About Us</h2> 
+    <p>We build modern websites with latest technologies.</p> 
+  </section> 
+ 
+  <section id="services"> 
+    <h2>Our Services</h2> 
+    <article><h3>Web Design</h3><p>Beautiful responsive designs.</p></article> 
+    <article><h3>Development</h3><p>Robust web applications.</p></article> 
+  </section> 
+ 
+  <section id="contact"> 
+    <h2>Contact Us</h2> 
+    <p>Email: info@example.com | Phone: +91-9999999999</p> 
+  </section> 
+ 
+  <footer><p>&copy; 2024 My Website. All rights reserved.</p></footer> 
+</body> 
+</html>
